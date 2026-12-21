@@ -10,7 +10,7 @@ buildscript {
         classpath("com.android.tools.build:gradle:9.3.1")
         classpath("com.github.dcendents:android-maven-gradle-plugin:2.1")
         classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0")
-        classpath("org.jlleitschuh.gradle:ktlint-gradle:14.0.1")
+        classpath("org.jlleitschuh.gradle:ktlint-gradle:15.0.1")
     }
 }
 
